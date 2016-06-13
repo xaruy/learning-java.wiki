@@ -21,3 +21,6 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * SpEL表达式
 
 运行实例：[springidol](https://github.com/xaruy/learning-java/tree/master/springidol)
+
+## 第三章 最小化Spring XML配置
+### 主要内容
