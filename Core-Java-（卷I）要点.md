@@ -162,4 +162,7 @@
      * 利用反射分析类的能力
 
       `java.lang.reflect`包中三个类：`Field` `Method` `Constructor`,分别描述类的域，方法和构造器
+
+## 6. 接口与内部类
+  
   
