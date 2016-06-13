@@ -86,6 +86,21 @@
         public abstract String getDescription();
     }
    ```
+  * Object:所有类的超类
+    * 可以使用Object类型的变量引用任何类型的变量
+      ```java
+
+       Object obj = new Employee();
+       Employee emp = (Employee)obj;
+     ```
+    * equals()方法 检查两个对象是否相等，默认是比较两个对象是否有相同的引用，如果要比较两个对象状态相等，需要自己重写。
+    * hashCode()方法 Object类中，默认hashCode值为对象的存储地址，如果要重写equals，就必须重写定义hashCode方法。
+      ```java
+
+      public int hasCode(){
+          return Objects.hash(name,salary,hireDay);
+      }
+     ```
 
 
      
