@@ -24,6 +24,6 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 
 ## 第三章 最小化Spring XML配置
 ### 主要内容
-* bean的自动装配与自动检测
-* 注解配置
+* bean的自动装配 byName, byType, contructor, autodetect
+* 注解配置，默认禁用注解装配，开启<context:component-scan> 自动检测bean
 * 基于java的spring配置
