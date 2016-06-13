@@ -69,9 +69,24 @@
   * 多态，一个超类变量既可以引用超类，也可以引用该超类的任意子类
   * final修饰的类和方法，阻止继承
 
+    `final class Executive extends Manager { ... }`
+
+  * 类的强制类型转换，可以使用 instanceof 运算符进行检查是否能够成功转换
     ```java
-    final class Executive extends Manager { ... }
+     
+     if(staff[1] instanceof Manager){
+         Manager boss = (Manager) staff[1];
+     }
+    ```
+
+  * 抽象类与抽象方法，使用`abstract`关键字修饰。包含抽象方法的类必须被声明为抽象类
+   ```java
+    abstract class Person{
+        ...
+        public abstract String getDescription();
+    }
    ```
+
 
      
     
