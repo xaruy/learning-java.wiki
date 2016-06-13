@@ -20,4 +20,4 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * 装配集合
 * SpEL表达式
 
-运行实例：
+运行实例：[springidol](https://github.com/xaruy/learning-java/tree/master/springidol)
