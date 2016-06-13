@@ -14,10 +14,10 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 
 ## 第二章 装配Bean
 ### 主要内容
-*构造器注入和属性注入
-*工厂方法创建bean
-*bean的作用域 scope属性，默认是singletion
-*装配集合
-*SpEL表达式
+* 构造器注入和属性注入
+* 工厂方法创建bean
+* bean的作用域 scope属性，默认是singletion
+* 装配集合
+* SpEL表达式
 
 运行实例：
