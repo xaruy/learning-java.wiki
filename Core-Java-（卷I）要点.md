@@ -149,4 +149,17 @@
    `
 
   * 反射
+     * Class类
+      
+      `Object.getClass()`返回一个Class类型实例，`Class.getName()`方法返回类的名字，静态方法forName()获取对应类名的Class对象
+      ```java
+       Class c  = e.getClass()
+       String n = c.getName();
+       String className = "java.util.Date";
+       Class cl = Class.forName(className);
+     ```
+
+     * 利用反射分析类的能力
+
+      `java.lang.reflect`包中三个类：`Field` `Method` `Constructor`,分别描述类的域，方法和构造器
   
