@@ -101,7 +101,52 @@
           return Objects.hash(name,salary,hireDay);
       }
      ```
+  * 泛型数组列表 ArrayList ,解决数组不能改变大小的问题
+    ```java
 
+    ArrayList<Employee> staff = new ArrayList<>();
+   ```
+   使用`add()`方法添加元素进数组列表中
+   ```java
+
+   staff.add(new Employee());
+  ```
+  `size()`方法返回数组列表实际元素数目
+   ```java
+
+    staff.size();
+   ```
+   _ArrayList 对插入和删除操作效率比较低，有经常的操作建议使用链表_
+
+  * 对象包装器与自动装箱、拆箱 包装器：`Integer` `Long` `Float` `Double` `Short` `Byte` `Character` `Void` `Boolean`
+  
+  * 参数数量可变的方法
+    ```java
+
+    public void max(double... values){
+        double largest = Double.MIN_VALUE;
+        for(double v : values) if(v> largest) largest = v;
+        return largest;
+    }
+    double m = max(3.1, 40.4, -5);
+   ```
+   double... 表示传人double[]数组,编译器将 new double[]{3.1, 40.4, -5}传给max方法
+
+  * 枚举类 Enum
+   ```java
+
+    public enum Size{
+        SMALL("S"),MEDIUM("M"),LARGE("L"),EXTRA_LARGE("XL");
+        private String abbreviation;
+        private Size(String abbreviation) { this.abbreviation = abbreviation; }
+        public String getAbbreviation() { return abbreviation; }
+    }
+   ```
+   values()方法返回全部枚举值的数组
+
+   `
+    Size[] s = Size.values();
+   `
 
      
     
