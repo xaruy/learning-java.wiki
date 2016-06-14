@@ -1,2 +1,0 @@
-[点击查看大图](https://raw.githubusercontent.com/xaruy/learning-java/master/resources/tomcat%E7%BB%93%E6%9E%84.jpg)
-![](https://raw.githubusercontent.com/xaruy/learning-java/master/resources/tomcat%E7%BB%93%E6%9E%84.jpg)
