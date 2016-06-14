@@ -174,11 +174,24 @@
     Employee copy2 = original.clone();//复制一个新的对象，各自改变状态不影响。但只是“浅拷贝”，包含的内部对象还是指向同一空间
    ```
     标记接口`Cloneable`,在使用对象克隆时应该实现这个接口，并将`clone`重写定义为public,调用`super.clone();`
+    
     ```java
-
+    //实现浅拷贝
     class Employee implements Cloneable{
+        ...
         public Employee clone() throws CloneNotSupportedException{
             return(Employee) super.clone();
+        }
+    }
+
+    //实现深拷贝
+    class Employee implements Cloneable{
+        Date hierDay;//内部可变对象域
+        ...
+        public Employee clone() throws CloneNotSupportedException{
+            Emloyee cloned = (Employee) super.clone();
+            cloned.hierDay = (Date) hireDay.clone(); //同时拷贝内部的可变对象域
+            return cloned;
         }
     }
    ```
