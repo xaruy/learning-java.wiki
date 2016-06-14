@@ -153,6 +153,7 @@
       
       `Object.getClass()`返回一个Class类型实例，`Class.getName()`方法返回类的名字，静态方法forName()获取对应类名的Class对象
       ```java
+
        Class c  = e.getClass()
        String n = c.getName();
        String className = "java.util.Date";
@@ -164,5 +165,22 @@
       `java.lang.reflect`包中三个类：`Field` `Method` `Constructor`,分别描述类的域，方法和构造器
 
 ## 6. 接口与内部类
+  * 接口中的方法默认为public
+  * 对象克隆 `clone()`，属于Object类中的`protected`方法
+    ```java
+
+    Employee original = new Employee();
+    Employee copy1 = original; //引用同一个对象，改变其中一个状态，另一个同时改变
+    Employee copy2 = original.clone();//复制一个新的对象，各自改变状态不影响。但只是“浅拷贝”，包含的内部对象还是指向同一空间
+   ```
+    标记接口`Cloneable`,在使用对象克隆时应该实现这个接口，并将`clone`重写定义为public,调用`super.clone();`
+    ```java
+
+    class Employee implements Cloneable{
+        public Employee clone() throws CloneNotSupportedException{
+            return(Employee) super.clone();
+        }
+    }
+   ```
   
   
