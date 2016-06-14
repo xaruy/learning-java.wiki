@@ -195,5 +195,37 @@
         }
     }
    ```
+
+## 7. 异常、断言、日志和调试
+  * 异常 所有异常都由`Throwable`继承而来,分为Error和Exception
+    * Error 描述运行时系统的内部错误和资源耗尽错误，除了告知用户，并尽力使程序安全退出，无能为力做其他事
+    * Exception 分为派生于 `RuntimeException` 和其它分支异常
+      * `RuntimeException`  由程序错误导致的异常
+         类型转换错误、数组访问越界、访问空指针等
+      * 其它异常
+         试图打开文件尾部后面读取数据、试图打开不存在的文件、试图根据字符串查找一个不存在的Class对象等
+    * 派生于Error和RuntimeException的异常为未检查(unchecked)异常,其他异常为已检查(checked)异常   
+      * 一个方法必须声明所有可能抛出的已检查异常，否则编译器会给出错误信息。而未检查异常要么是无能为力的Error，要么是应该避免发生的RuntimeException。
+    * 创建异常类 继承`Exception`类或其子类
+      ```java
+       //创建异常
+       class FileFormatException exends IOException{
+           public FileFormatException() {}
+           public FileFormatException(String gripe) {//带有描述信息的构造器
+               super(gripe);
+           }
+       }
+
+      //抛出异常
+      String readData(BufferedReader in) throws FileFormatException{
+          ...
+          while(...){
+              if(ch == -1) {
+                  if(n < len) { throw new FileFormatException();}
+              }
+          }
+      }
+      ```
+        
   
   
