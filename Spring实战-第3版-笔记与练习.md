@@ -29,3 +29,5 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * 使用限定器@Qualifier,解决装配歧义问题
 * 注解配置，默认禁用注解装配，开启<context:component-scan> 自动检测bean
 * 基于java的spring配置
+
+运行实例：[auto-springidol](https://github.com/xaruy/learning-java/tree/master/auto-springidol)
