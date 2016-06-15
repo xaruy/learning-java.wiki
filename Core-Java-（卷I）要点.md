@@ -233,6 +233,34 @@
   `ArrayList<String> files = new ArrayList<>();`
 
 ## 13. 集合
+  * 使用java类库实现数据结构
+  * 集合接口
+    * 队列接口 `interface Queue<E>`,有两种实现：
+      1. 循环数组 `ArrayDeque`类
+      2. 链表     `LinkedList`类
+    * 集合类的基本接口为 `Collection` ,包含两个主要方法
+     ```java
 
+      public interface Collection<E> {
+          bolean add(E element); //向集合添加元素
+          Iterator<E> iterator(); //返回一个实现Iterator接口的对象
+      }
+     ```
+     迭代器接口
+     ```java
+
+      public interface Iterator<E> {
+          E next();//逐个访问集合中的元素
+          boolean hasNext();//检查是否存在下一个元素
+          void remove();//删除元素
+      }
+     ```
+     使用for each循环
+     ```java
+
+     Collection<String> c = ...;
+     for(String element : c) {...};
+     ```
+     _任何实现了`Iterable`接口的对象都可以使用 for each循环，Collection接口扩展了Iterable接口，所有标准类库中的任何集合都可以使用for each_
 
   
