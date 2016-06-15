@@ -288,4 +288,7 @@
       散列表（hash table）为每个对象计算出一个整数散列码（hash code）
       `HashSet`类实现了基于散列表的集
     * 数集 `TreeSet` 类，有序集合
+  * 集合框架
+
+    ![](https://raw.githubusercontent.com/xaruy/learning-java/master/resources/%E9%9B%86%E5%90%88%E6%A1%86%E6%9E%B6.jpg)
   
