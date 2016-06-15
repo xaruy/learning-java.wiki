@@ -262,5 +262,23 @@
      for(String element : c) {...};
      ```
      _任何实现了`Iterable`接口的对象都可以使用 for each循环，Collection接口扩展了Iterable接口，所有标准类库中的任何集合都可以使用for each_
+     ```java
+
+     public interface Iterable<E> {
+         Iterator<E> iterator(); //Iterable只包含这一个方法
+     }
+     ```
+  * 具体集合
+    * 链表 `LinkedList`类 ，`LinkedList.add`方法只能将对象添加到链表尾部
+      有序集合 提供`ListIterator`接口,包含add方法，能够从任何位置插入对象
+      ```java
+
+      interface ListIterator<E> extends Iterator<E> {
+          void add(E element);
+          E previous(); //反向遍历链表
+          boolean hasPrevious();
+          ...
+      }
+      ```
 
   
