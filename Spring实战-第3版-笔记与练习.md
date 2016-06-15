@@ -31,3 +31,9 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * 基于java的spring配置
 
 运行实例：[auto-springidol](https://github.com/xaruy/learning-java/tree/master/auto-springidol)
+
+## 第四章 面向切面的Spring
+### 主要内容
+* AOP主要概念：通知（Advice）、连接点（Joinpoint）、切点（Poincut）、切面（Aspect）是通知+切点、引入（Introduction）、织入（Weaving）
+* Spring只支持对方法的连接点，如果需要更细粒度的连接点，需要注入到AspectJ切面中
+* 通知和切点解决了：做什么、什么时候和在何处的问题。
