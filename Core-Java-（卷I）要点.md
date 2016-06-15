@@ -269,7 +269,7 @@
      }
      ```
   * 具体集合
-    * 链表 `LinkedList`类 ，`LinkedList.add`方法只能将对象添加到链表尾部
+    * 链表 实现`List`接口的`LinkedList`类 ，`LinkedList.add`方法只能将对象添加到链表尾部
       有序集合 提供`ListIterator`接口,包含add方法，能够从任何位置插入对象
       ```java
 
@@ -277,8 +277,15 @@
           void add(E element);
           E previous(); //反向遍历链表
           boolean hasPrevious();
+          void set(E newElement)();取代上一个遍历的元素
           ...
       }
       ```
-
+    * 数组列表 实现`List`接口的`ArrayList`类
+      Vector同步所有方法，消耗大量时间，可以用两个线程安全的访问。ArrayList不同步方法。
+    * 散列集 无序集合
+      查找元素快，但没有顺序    
+      散列表（hash table）为每个对象计算出一个整数散列码（hash code）
+      `HashSet`类实现了基于散列表的集
+    * 数集 `TreeSet` 类，有序集合
   
