@@ -39,3 +39,5 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * 通知和切点解决了：做什么、什么时候和在何处的问题
 * 使用AspectJ的切点表达式语言定义切点
 * 使用注解引入切面
+
+运行实例：[aop-springidol](https://github.com/xaruy/learning-java/tree/master/aop-springidol)
