@@ -41,3 +41,7 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * 使用注解引入切面
 
 运行实例：[aop-springidol](https://github.com/xaruy/learning-java/tree/master/aop-springidol)
+
+## 第五章 征服数据库
+* DAO通过接口方式与服务层实现松耦合
+* Spring JDBC提供多数数据库访问异常，并且与持久化框架无关
