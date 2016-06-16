@@ -49,3 +49,11 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * Spring 将数据访问过程中固定的和可变的部分划分为模版(template)和回调(callback)
 * 在实际应用中建议通过服务器的JNDI连接池中获取连接的数据源
 * _SimpleJdbcDaoSupport 及 SimpleJdbcTemplate已经在pring3.1中被废弃,由JdbcDaoSupport 或NamedParameterJdbcDaoSupport(派生于JdbcDaoSupport)代替_
+
+运行实例：
+
+[传统JDBC模式](https://github.com/xaruy/learning-java/tree/master/spitter-jdbc)
+
+[运用JDBC模版](https://github.com/xaruy/learning-java/tree/master/spitter-jdbc-template)
+
+[集成Hibernate](https://github.com/xaruy/learning-java/tree/master/spitter-hibernate)
