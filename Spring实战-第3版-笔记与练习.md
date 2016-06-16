@@ -48,3 +48,4 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * Spring JDBC采用了非检查性异常类型，因此不需要catch代码块
 * Spring 将数据访问过程中固定的和可变的部分划分为模版(template)和回调(callback)
 * 在实际应用中建议通过服务器的JNDI连接池中获取连接的数据源
+* _SimpleJdbcDaoSupport 及 SimpleJdbcTemplate已经在pring3.1中被废弃,由JdbcDaoSupport 或NamedParameterJdbcDaoSupport(派生于JdbcDaoSupport)代替_
