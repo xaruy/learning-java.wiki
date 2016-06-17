@@ -57,3 +57,10 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 [运用JDBC模版](https://github.com/xaruy/learning-java/tree/master/spitter-jdbc-template)
 
 [集成Hibernate](https://github.com/xaruy/learning-java/tree/master/spitter-hibernate)
+
+## 第五章 事务管理
+* 事务的ACID特性
+* 编码式和声明式事务管理的支持
+* spring 提供多种事务管理器充当特定平台的事务实现门面
+* 两种事务实现的优缺点
+* 声明式事务的5个属性控制管理事务策略
