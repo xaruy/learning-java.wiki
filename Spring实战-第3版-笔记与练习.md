@@ -58,9 +58,17 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 
 [集成Hibernate](https://github.com/xaruy/learning-java/tree/master/spitter-hibernate)
 
-## 第五章 事务管理
+## 第六章 事务管理
 * 事务的ACID特性
 * 编码式和声明式事务管理的支持
 * spring 提供多种事务管理器充当特定平台的事务实现门面
 * 两种事务实现的优缺点
 * 声明式事务的5个属性控制管理事务策略
+
+## 第七章 使用MVC构建Web应用程序
+* 所有请求经由前端控制器 DispatcherServlet分配给Spring 控制器
+* 处理器映射通过url请求来分发给对应的控制器
+* 对静态资源的处理使用 <mvc:resources>元素
+* 配置注解将请求映射给控制器和控制方法使用@RequestMapping
+* 解析视图，Spring自带多个视图解析器，约定优于配置的开发模式
+* 使用Apache Tiles页面布局管理器
