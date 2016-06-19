@@ -72,3 +72,5 @@ _**PS.每个实例使用Maven管理，能够独立运行**_
 * 配置注解将请求映射给控制器和控制方法使用@RequestMapping
 * 解析视图，Spring自带多个视图解析器，约定优于配置的开发模式
 * 使用Apache Tiles页面布局管理器
+
+运行实例 [spitter-mvc](https://github.com/xaruy/learning-java/tree/master/spitter-mvc)
