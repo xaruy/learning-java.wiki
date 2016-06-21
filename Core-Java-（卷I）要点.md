@@ -160,6 +160,13 @@
        Class cl = Class.forName(className);
      ```
 
+     * 'newInstance()'方法快速创建一个类的实例
+     ```java
+
+     String s = "java.util.Date";
+     Object m = Class.forName(s).newInstance();
+     ```
+
      * 利用反射分析类的能力
 
       `java.lang.reflect`包中三个类：`Field` `Method` `Constructor`,分别描述类的域，方法和构造器
