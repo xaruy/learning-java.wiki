@@ -160,7 +160,7 @@
        Class cl = Class.forName(className);
      ```
 
-     * 'newInstance()'方法快速创建一个类的实例
+     * `newInstance()`方法快速创建一个类的实例
      ```java
 
      String s = "java.util.Date";
